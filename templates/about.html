@@ -1,0 +1,123 @@
+{% extends 'base.html' %}
+
+{% block title %}About{% endblock title %}
+
+{% block body %}
+
+<!-- Hero Section -->
+<div class="text-center mb-5 animate-fade">
+    <h1 class="fw-bold display-5">✨ MyTodo</h1>
+    <p class="text-muted">Organize your life. One task at a time.</p>
+</div>
+
+<!-- About Card -->
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <div class="card animate-slide">
+            <div class="card-header text-center">
+                <i class="bi bi-info-circle me-2"></i>About Project
+            </div>
+
+            <div class="card-body">
+
+                <p>
+                    MyTodo is a modern task management app built using Flask.
+                    It helps users manage tasks efficiently with a clean UI and smooth experience.
+                </p>
+
+                <hr>
+
+                <!-- Features -->
+                <h5>🚀 Features</h5>
+                <ul>
+                    <li>Add, update, delete tasks</li>
+                    <li>Search functionality 🔍</li>
+                    <li>Dark/Light mode 🌙</li>
+                    <li>Responsive design 📱</li>
+                </ul>
+
+                <hr>
+
+                <!-- Tech Stack -->
+                <h5>🛠 Tech Stack</h5>
+                <div class="d-flex flex-wrap gap-2">
+                    <span class="badge bg-primary">Flask</span>
+                    <span class="badge bg-success">SQLite</span>
+                    <span class="badge bg-warning">Bootstrap</span>
+                </div>
+
+                <hr>
+
+                <!-- Why Project -->
+                <h5>💡 Why this project?</h5>
+                <p>
+                    This project demonstrates CRUD operations, database handling,
+                    and full-stack fundamentals using Flask.
+                </p>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Developer Section -->
+<div class="row justify-content-center mt-5">
+    <div class="col-lg-4">
+        <div class="card text-center animate-zoom">
+            <div class="card-body">
+                <i class="bi bi-person-circle display-4 mb-3"></i>
+                <h5>Rounak Khapre</h5>
+                <p class="text-muted">Aspiring Full Stack Developer</p>
+
+                <div class="d-flex justify-content-center gap-2">
+                    <a href="https://github.com/rounakkhapre2001" class="btn btn-outline-primary btn-sm">GitHub</a>
+                    <a href="https://www.linkedin.com/in/rounak-khapre2001/" class="btn btn-outline-success btn-sm">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- CTA -->
+<div class="text-center mt-5 animate-fade">
+    <a href="/" class="btn btn-primary">
+        <i class="bi bi-arrow-left"></i> Back to Home
+    </a>
+</div>
+
+{% endblock body %}
+
+{% block scripts %}
+
+<style>
+/* Animations */
+.animate-fade {
+    animation: fadeIn 1s ease-in-out;
+}
+
+.animate-slide {
+    animation: slideUp 0.8s ease-in-out;
+}
+
+.animate-zoom {
+    animation: zoomIn 0.8s ease-in-out;
+}
+
+/* Keyframes */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { transform: translateY(40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes zoomIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+</style>
+
+{% endblock scripts %}
